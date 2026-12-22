@@ -1,9 +1,11 @@
+> 원본 저장소는 비공개라 링크를 풀었습니다.
+
 # 대시보드 OS — 개인 생산성 관리 시스템 개발 보고서
 
 **작성자**: 이재엽 (Jaeyeup Lee)
 **소속 과정**: 우송대학교 2026-2학기 — AI 컴퓨터 운영체제 실습 · AI시대 소프트웨어공학 · AITool 기반 소프트웨어공학
 **수행 기간**: 2026-09-02 착수 · 2026-11-30 완료 목표 (본 보고서는 3주차 시점 중간 보고)
-**저장소**: https://github.com/gamercross/my-setup-proj
+**저장소**: `https://github.com/gamercross/my-setup-proj`
 **결정 기록**: ADR 35건 (결정 1건 = 파일 1건)
 
 ---
@@ -262,7 +264,7 @@ flowchart TB
 
 ### 프로젝트 자료
 
-1. 코드 저장소 — https://github.com/gamercross/my-setup-proj
+1. 코드 저장소 — `https://github.com/gamercross/my-setup-proj`
 2. 역 계획서 및 쇼케이스 저장소 — https://github.com/gamercross/my-setup-proj-story
 3. 웹 데모 — https://gamercross.github.io/my-setup-proj/
 4. 쇼케이스 랜딩페이지 — https://gamercross.github.io/my-setup-proj-story/
