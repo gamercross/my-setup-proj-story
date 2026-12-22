@@ -2,8 +2,7 @@
 
 **목적은 진척률이 아니라 지식이다.** `my-setup-proj`(개인 생산성 대시보드 OS)는 흩어진
 프로젝트·경험을 시각화·도식화해 지식의 가치를 올리고, 그 지식이 쌓여 역량이 느는 방향을
-한눈에 보이게 한다. 코드는 [gamercross/my-setup-proj](https://github.com/gamercross/my-setup-proj)
-에 있고, 이 저장소는 그 프로젝트의 **회고 문서와 발표용 페이지**만 따로 모아 GitHub Pages 로 공개한다.
+한눈에 보이게 한다. 코드 저장소는 비공개입니다. 이 저장소는 그 프로젝트의 **회고 문서와 발표용 페이지**만 따로 모아 GitHub Pages 로 공개한다.
 
 ## 페이지
 
@@ -19,7 +18,6 @@
 
 ## 원본
 
-- 코드·ADR·전체 문서: [gamercross/my-setup-proj](https://github.com/gamercross/my-setup-proj)
 - 라이브 앱 데모(웹): https://gamercross.github.io/my-setup-proj/
 
 우송대학교 2026-2학기 3개 강의(AI 컴퓨터 운영체제 실습 / AI시대 소프트웨어공학 /

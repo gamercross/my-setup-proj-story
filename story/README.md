@@ -16,8 +16,8 @@
 ## 원본 출처
 
 이 폴더의 모든 내용은 지어낸 게 아니라 실제 작업 기록에서 나왔다 — 근거는
-[RAW_STORIES.md](../RAW_STORIES.md)(사용자가 직접 남긴 원문 진술), 메인 저장소의
-[REVERSE_PLAN.md](https://github.com/gamercross/my-setup-proj/blob/main/docs/REVERSE_PLAN.md),
+[RAW_STORIES.md](../RAW_STORIES.md)(사용자가 직접 남긴 원문 진술), 메인 저장소(비공개)의
+[REVERSE_PLAN.md](../REVERSE_PLAN.md),
 ADR 파일들, 그리고 git 커밋 이력이다. 각 문서 하단에 정확한 출처를 남긴다.
 
 ---
